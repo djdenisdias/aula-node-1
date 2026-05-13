@@ -1,0 +1,22 @@
+{
+  "name": "aula-node-1",
+  "version": "1.0.0",
+  "description": "Curso de Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/djdenisdias/aula-node-1.git"
+  },
+  "author": "Denis Dias Ferreira",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/djdenisdias/aula-node-1/issues"
+  },
+  "homepage": "https://github.com/djdenisdias/aula-node-1#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
