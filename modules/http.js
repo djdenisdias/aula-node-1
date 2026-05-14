@@ -54,7 +54,6 @@ const server = http.createServer((req, res) => {
 
     res.writeHead(200, { "Contente-Type": "application/json" });
     res.end(JSON.stringify(users));
-    // res.end(JSON.parse(users));
   }
 });
 
